@@ -35,6 +35,25 @@ A teoria fica em [0-conteudo](0-conteudo/README.md), organizada por tema:
 5. [GitLab CI/CD](0-conteudo/README.md#gitlab-cicd): automatizar o caminho do código até o ambiente.
 6. [GitHub Actions](0-conteudo/README.md#github-actions): o mesmo caminho na outra plataforma.
 
+## Prática
+
+Depois da teoria, o que eu realmente montei: [1-pratica](1-pratica/README.md), um caderno de bordo do zero ao
+GitOps, na ordem em que construí. Um cluster Kubernetes local (k3d) com Argo CD, segredos criptografados no Git
+e um runner de CI dentro do próprio cluster, tudo descrito em um repositório de deploy.
+
+| Etapa | O que cobre |
+|---|---|
+| [00 · Ambiente](1-pratica/00-ambiente/wsl-ubuntu-users-and-tooling.md) | WSL, usuários Linux e as ferramentas (`kubectl`, `helm`, `k3d`) |
+| [01 · Cluster](1-pratica/01-cluster/k3d-cluster-and-nodes.md) | k3d, nós, contexts e namespaces |
+| [02 · GitOps](1-pratica/02-gitops-argocd/app-of-apps-and-appprojects.md) | Argo CD: App of Apps, AppProjects e ApplicationSet |
+| [03 · Plataforma](1-pratica/03-plataforma/namespaces-and-pod-security.md) | Pod Security, NetworkPolicy, Kyverno, RBAC, Traefik e TLS |
+| [04 · Dados e segredos](1-pratica/04-dados-segredos/sealed-secrets-and-key-backup.md) | Postgres e Sealed Secrets |
+| [05 · CI/CD](1-pratica/05-ci-cd/gitlab-runner-on-kubernetes.md) | GitLab Runner no Kubernetes |
+| [06 · Aplicações](1-pratica/06-aplicacoes/esteira-apps-kustomize-overlays.md) | Kustomize: base e overlays |
+| [07 · Decisões](1-pratica/07-decisoes/conventions-and-pendencies.md) | Decisões, convenções e pendências |
+
+O índice completo, com o que cada página ajuda a lembrar, está no [README da prática](1-pratica/README.md).
+
 ## Estrutura
 
 ```text
@@ -45,4 +64,14 @@ A teoria fica em [0-conteudo](0-conteudo/README.md), organizada por tema:
 ├── servidores/          # Linux e Windows Server
 ├── gitlab-pipelines/
 └── github-workflows/
+
+1-pratica/               # O que eu montei: cluster, Argo CD, segredos, runner
+├── 00-ambiente/
+├── 01-cluster/
+├── 02-gitops-argocd/
+├── 03-plataforma/
+├── 04-dados-segredos/
+├── 05-ci-cd/
+├── 06-aplicacoes/
+└── 07-decisoes/
 ```
