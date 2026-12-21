@@ -39,18 +39,6 @@ Windows 11 + WSL2 (Ubuntu) + Docker Desktop
 | **06 · Aplicações** | [esteira-api e esteira-web (Kustomize)](06-aplicacoes/esteira-apps-kustomize-overlays.md) | Base vs overlay, por que estão `Degraded`. |
 | **07 · Decisões** | [Decisões, convenções e pendências](07-decisoes/conventions-and-pendencies.md) | O que está fechado, o que está errado hoje e o que vem depois. |
 
-## Como ler as páginas
-
-Cada página segue o mesmo roteiro: **o que é**, **por que montei assim**, **como fiz** (poucos trechos e links para
-o repo), **como validar** e **como desfazer**. Três marcações aparecem pelo caminho:
-
-- **`> Correção:`** onde as minhas anotações originais estavam erradas ou imprecisas, com a fonte oficial.
-- **`> PENDENTE:`** o que eu ainda não consegui registrar (log, print, comando exato) e não vou inventar.
-- **`> Atenção:`** armadilhas e coisas que não são óbvias.
-
-Onde eu não conferi algo na documentação oficial, a página diz isso. O estado do cluster foi conferido em
-2026-12-20.
-
 ## Estado atual, em uma linha
 
 Argo CD, plataforma, Postgres e runner estão `Synced` e `Healthy`. `esteira-api-qa` e `esteira-web-qa` estão
